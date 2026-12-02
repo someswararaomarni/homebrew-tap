@@ -1,7 +1,9 @@
 # someswararaomarni/tap
 
-Homebrew tap for [BudsBar](https://github.com/someswararaomarni/BudsBar).
+Homebrew tap for [HaloBar](https://github.com/someswararaomarni/HaloBar) (formerly BudsBar).
 
 ```bash
-brew install --cask someswararaomarni/tap/budsbar
+brew tap someswararaomarni/tap
+brew trust someswararaomarni/tap
+brew install --cask someswararaomarni/tap/halobar
 ```
