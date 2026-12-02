@@ -1,6 +1,6 @@
 cask "budsbar" do
   version "1.3.0"
-  sha256 "354e2733b8cb814837e19927dbf595727cb426771f79f3f756db8a12b1b2a4b3"
+  sha256 "4d4bc218bd1f99473e2c20a0926f0fc7482368029e3df735af3749138b71d3c2"
 
   url "https://github.com/someswararaomarni/BudsBar/releases/download/v#{version}/BudsBar-#{version}.zip"
   name "BudsBar"
