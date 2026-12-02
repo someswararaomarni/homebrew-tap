@@ -1,6 +1,6 @@
 cask "halobar" do
-  version "1.5.0"
-  sha256 "5d4235fa64c55b32421e603e9d92e2afff6c5619a356495c83966bac0ef8ed9e"
+  version "1.5.1"
+  sha256 "f8d61a82b12dda32b67d4dcabe36168e3d4c42a2bbb07801b68543e8222093d5"
 
   url "https://github.com/someswararaomarni/HaloBar/releases/download/v#{version}/HaloBar-#{version}.zip"
   name "HaloBar"
