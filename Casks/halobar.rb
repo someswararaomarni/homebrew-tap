@@ -1,6 +1,6 @@
 cask "halobar" do
-  version "1.6.0"
-  sha256 "21ff14cdb97eafaeed7e8ce5052a165a71371b1d68f390a07734e6a801b41334"
+  version "1.6.1"
+  sha256 "46f499e3c33402b115b95b180a2bc7794c6dcb42997a22a582dc3224f27ea8b0"
 
   url "https://github.com/someswararaomarni/HaloBar/releases/download/v#{version}/HaloBar-#{version}.zip"
   name "HaloBar"
@@ -20,5 +20,7 @@ cask "halobar" do
 
   zap trash: [
     "~/Library/Preferences/app.halobar.HaloBar.plist",
+    "~/Library/Application Support/HaloBar",
+    "~/Library/Logs/HaloBar.log",
   ]
 end
